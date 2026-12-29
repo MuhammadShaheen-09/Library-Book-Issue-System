@@ -1,0 +1,7 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {"type": "java", "name": "Run Library Book Issue System", "request": "launch", "mainClass": "library.LibraryApp"},
+    {"type": "java", "name": "Run Validation Tests", "request": "launch", "mainClass": "library.ValidationTest"}
+  ]
+}

@@ -1,0 +1,12 @@
+PASS: Valid issue
+PASS: Empty name
+PASS: Blank book title
+PASS: Alphabetic roll number
+PASS: Zero roll number
+PASS: Overflow during number conversion
+PASS: No category
+PASS: No edition
+PASS: Return date before issue date
+PASS: Invalid calendar date
+PASS: Invalid date format
+All 11 tests passed.
